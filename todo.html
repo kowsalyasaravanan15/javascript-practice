@@ -1,0 +1,116 @@
+<!-- <div id="box">
+    <p>hello</p>
+</div>
+<script>
+    var data=document.getElementById("box");
+    // console.log(data.textContent)
+    console.log(data.innerHTML)
+</script> -->
+
+
+<!-- 
+<div id="one">
+    hello
+</div>
+<script>
+    var div=document.getElementById("one")
+    div.textContent="<h1>byee</h1>"
+</script> -->
+
+
+<!-- 
+<div class="one">
+    hello
+</div>
+<script>
+    var div=document.querySelector(".one")
+    div.textContent="<h1>byee</h1>"
+</script> -->
+
+
+
+<!-- <h1 class="ok">one</h1>
+<h1 class="ok">two</h1>
+<h1 class="ok">three</h1>
+    
+
+<script>
+    var div=document.querySelectorAll(".ok")
+    console.log(div)
+</script> -->
+
+
+<!-- <h1 class="ok">one</h1>
+<h1 class="ok">two</h1>
+<h1 class="ok">three</h1>
+
+<script>
+    var div=document.querySelectorAll(".ok")
+    for(count=0;count<div.lenght;count=count+1)
+{
+    console.log(div[count].textContent)
+}
+</script> -->
+
+<!-- <div>
+    <h1>kowsi</h1>
+</div>  
+<script>
+    var div=document.querySelector("div")
+    div.append("hello")
+</script> -->
+
+
+<!-- <div>
+    <h1>kowsi</h1>
+</div>  
+<script>
+    var div=document.querySelector("div")
+    div.prepend("hello")
+</script> -->
+
+
+<!-- <div>
+    <h1>kowsi</h1>
+    <h1>vijay</h1>
+</div>  
+<script>
+    var div=document.querySelector("div")
+    var h1=document.createElement("h1")
+    h1.textContent="hello"
+    div.insertAdjacentElement("afterend",h1)   
+</script> -->
+
+
+<!-- <div>
+    <h1>kowsi</h1>
+    <h1>vijay</h1>
+</div>  
+<script>
+    var div=document.querySelector("div")
+    var h1=document.createElement("h1")
+    h1.textContent="hello"
+    div.insertAdjacentElement("beforebegin",h1)   
+</script> -->
+
+<input id="input">
+<button onclick="add()">Add</button>
+<u1 id="list-container">
+    <li>hello
+        <button onlick="deleteItem(event)">Delete</button>
+    </li>
+</u1>
+<script>
+    var ul = document.getElementById("list-container")
+    var input = document.getElementById("input")
+    function add() 
+    {
+        var listitem = document.createElement("li")
+        listitem.innerHTML=input.value+"button onclick='deleteItem(event)'>Delete<?/button>"
+        ul.append(listitem)
+    }
+    function deleteItem(event)
+     {
+        event.target.parentElement.remove()
+    }
+</script>
